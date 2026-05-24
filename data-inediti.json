@@ -1,0 +1,315 @@
+[
+  {
+    "numero": 1,
+    "titolo": "La Mano Rossa",
+    "data": "01/10/1958",
+    "copertina": "img/texin1.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Benché ingiustamente braccato dalla Legge, Tex Willer sconfigge la cricca criminale di John Coffin e risolve con la giovane indiana Tesah l'enigma del totem misterioso. Sgominata anche la pericolosa banda della Mano Rossa, Tex aiuta il ranger Jeff contro El Diablo, un ricco messicano che ha armato un esercito personale. Guadagnata così la stima di Herbert Marshall, capo dei Texas Rangers, e di Kit Carson, uno dei suoi uomini migliori, il nostro eroe viene arruolato. Come prima missione, deve castigare Bill Mohican, rapitore di fanciulle, e poi via, in sella al fido Dinamite, verso Silver City..."
+  },
+  {
+    "numero": 2,
+    "titolo": "Uno contro venti",
+    "data": "01/12/1958",
+    "copertina": "img/texin2.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Appena sgominata banda di Bud Lowett che imperversa a Silver City, Tex Willer corre a liberare Kit Carson dalle grinfie di Kid Billy, razziatore e trafficante. Salvato l'amico, il Ranger ritrova Tesah a Santa Fe, dove il vile Don Felipe Fuentes crea scompiglio facendo credere agli indios Blancos e alla principessa Yogar di essere il condottiero di cui parlano le loro antiche profezie. Il tutto, naturalmente, per mettere le mani su un tesoro nascosto..."
+  },
+  {
+    "numero": 3,
+    "titolo": "Fuorilegge",
+    "data": "01/02/1959",
+    "copertina": "img/texin3.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Su consiglio di Tex, i Blancos si trasferiscono in terra americana. La frontiera viene varcata anche dall'esercito messicano, che assedia Fort Wellington. I nemici sono sbaragliati grazie al Ranger, ma nella regione continua ad agire la guerriglia, che conta su una coppia di spie: l'illusionista Steve Dickart, alias Mefisto, e sua sorella Lily. Scoperti da Tex, i due fuggono facendo ricadere sul Ranger la colpa di un loro delitto. Di nuovo braccato dalla Legge, Willer libera El Paso dalla cricca del corrotto sceriffo Benis, e incontra Montales, un rivoluzionario in lotta contro il regime messicano."
+  },
+  {
+    "numero": 4,
+    "titolo": "L'eroe del Messico",
+    "data": "01/04/1959",
+    "copertina": "img/texin4.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Assicurato alla giustizia quel Mefisto destinato a rivelarsi in futuro come il più diabolico e temibile dei suoi nemici, Tex sposa la causa di Montales e getta le basi di una lunga amicizia: con travestimenti e azioni di guerriglia, Willer contribuisce a farlo diventare governatore e a liberare il Messico da un oppressivo regime. Tornato in patria, Tex non fa in tempo a sgominare la banda del Rosso, un meticcio che terrorizza gli allevatori al soldo del farabutto Giudice Bess, che spunta all'orizzonte la minaccia di Mister X e dei trafficanti d'oppio di Wang-Ho…"
+  },
+  {
+    "numero": 5,
+    "titolo": "Satania!",
+    "data": "01/06/1959",
+    "copertina": "img/texin5.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Chi è il fantomatico Mister X? Cosa lega l'invalido mister Stern alla Setta del Drago di Wang-Ho? Per rispondere a queste domande, Tex si mette sulla pista del Giudice Bess, coinvolgendo anche Carson nella lotta contro i trafficanti d'oppio venuti dall'Oriente. Sgominati i criminali cinesi, appare Satania, spietata dark lady in maschera che semina il terrore con il servo giavanese Dakyar e il gorilla Gombo! Nessuno sa chi sia la donna dietro l'inquietante camuffamento: la sua identità è una sconcertante sorpresa, e terribile è la sua fine. Intanto, a Devil's Hole, la Legge non è più di casa…"
+  },
+  {
+    "numero": 6,
+    "titolo": "Doppio gioco",
+    "data": "01/09/1958",
+    "copertina": "img/texin6.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Devil's Hole è nelle mani della banda di Amos e Bill Benton. Amos rapisce il padre di Dora Linyard, proprietario di alcune miniere d'oro, per forzare la ragazza a sposarlo e allungare così gli artigli sui giacimenti. I Benton non hanno fatto però i conti con Tex e Kit Carson! Intanto, Montales langue nelle carceri messicane in seguito a un colpo di stato e, prima di liberarlo, Willer deve duellare con il pistolero Ken Logan, strappare la bella Lupe Velasco a Don Esteban e ai suoi sgherri, e affrontare Raimundo El Loco e le sue belve!"
+  },
+  {
+    "numero": 7,
+    "titolo": "Il patto di sangue",
+    "data": "01/01/1960",
+    "copertina": "img/texin7.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Sconfitto El Fierro, il traditore che lo ha venduto ai governativi messicani, e scampato ai selvaggi di Ximenes, Tex libera Montales dalle prigioni messicane. Lasciato l'amico a proseguire la lotta per la libertà della sua terra, Willer torna in patria e viene catturato dai Navajos durante le indagini su un contrabbando d'armi: rischia la morte al palo della tortura, ma Lilyth, figlia del capo Freccia Rossa, lo salva sposandolo. Tex, usando il campo indiano come base, e con indosso una maschera e un nero costume, compie letali incursioni contro i trafficanti capeggiati da Jerry Stone. Nasce così il mito di Aquila della Notte!"
+  },
+  {
+    "numero": 8,
+    "titolo": "Due contro cento",
+    "data": "01/03/1960",
+    "copertina": "img/texin8.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Con Tex e Dinamite c'è adesso anche il cane Satan! Il formidabile terzetto colpisce implacabile i trafficanti d'armi e i loro complici Piedi Neri che si sono serviti di Tagua, un Navajo rinnegato, per rapire Lilyth. Salvata la moglie e riunitosi a Kit Carson, Willer assesta il colpo finale ai contrabbandieri, ma poi lascia il corpo dei Rangers per avere più libertà d'azione. Stretta un'indissolubile amicizia con il Navajo Tiger Jack, Tex segue con lui le tracce della terribile Banda Dalton…"
+  },
+  {
+    "numero": 9,
+    "titolo": "L'ultima battaglia",
+    "data": "01/05/1960",
+    "copertina": "img/texin9.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Un volo nell'abisso segna la tragica fine di Eugenia Moore: innamorata di Bob Dalton e spia al suo servizio, vista sgominata la banda del proprio uomo per mano di Tex, Kit Carson e Tiger Jack, Eugenia preferisce uccidersi, forse per amore, forse per rimorso. Intanto, gli Yaqui vivono nel terrore: il sanguinario Dio Puma pretende sacrifici umani! Ma Willer e Tiger Jack scoprono che, dietro l'arcano, si celano le brame di ricchezza dello stregone Toba. Abbattuti i falsi idoli, Tex e Tiger puntano su El Paso e liberano la città dal giogo di Don Cesare Ibanez e dei suoi scagnozzi."
+  },
+  {
+    "numero": 10,
+    "titolo": "Il tranello",
+    "data": "01/07/1960",
+    "copertina": "img/texin10.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Sono passati alcuni anni. Tex vive nel campo di Freccia Rossa. Lilyth è morta durante un'epidemia dopo aver dato alla luce Kit Willer, chiamato Piccolo Falco dai Navajos. Kit Carson convince Aquila della Notte a rientrare nei Rangers e a partire per una pericolosa missione, protetto dal sacro wampum: deve vendicare Arkansas Joe e bloccare la congrega della Mano Rossa, aiutando così le Giubbe Rosse di Jim Brandon a impedire che il Canada torni sotto il monopolio della Compagnia delle Pellicce! L'impresa è titanica, ma Tex trova un formidabile alleato nel possente trapper canadese Gros-Jean..."
+  },
+  {
+    "numero": 11,
+    "titolo": "Il segno indiano",
+    "data": "01/09/1960",
+    "copertina": "img/texin11.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Il sacro wampum salva la vita a Tex e a Gros-Jean, finiti nelle mani degli indiani: i Dakotas riconoscono in Aquila della Notte il rispettato capo bianco dei Navajos. L'alleanza fra le tribù ribelli va in frantumi. Purtroppo, i Sacks, guidati da banditi bianchi, tentano un'estrema sortita: rapire Kit Willer per costringere Tex alla resa. Il vile piano fallisce sotto una tempesta di piombo! Tex e Gros-Jean, rimasto ferito l'amico Jim Brandon, si recano per conto delle Giubbe Rosse nell'Alto Yukon, insanguinato da una banda di rapinatori che seminano il terrore marchiando il terreno con orme d'orso…"
+  },
+  {
+    "numero": 12,
+    "titolo": "Il figlio di Tex",
+    "data": "01/11/1960",
+    "copertina": "img/texin12.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Raggiunti a Dawson da Jim Brandon, Tiger Jack e Kit Willer, Tex e Gros-Jean sgominano la Banda degli Orsi: l'unico superstite, il capo Brad Burley, finisce all'inferno sulla nave che trasporta a Vancouver l'oro dei cercatori, dove cerca invano di vendicarsi di Aquila della Notte che è imbarcato a bordo. Anni dopo, Piccolo Falco è cresciuto e, ormai abilissimo con pistola e coltello, può entrare in azione con il padre e Kit Carson: sventando un complotto contro la Compagnia Ferroviaria ordito da Black Sam e dalla Banda degli Incappucciati…"
+  },
+  {
+    "numero": 13,
+    "titolo": "Tex l'intrepido",
+    "data": "01/01/1961",
+    "copertina": "img/texin13.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Tale il padre, tale il figlio. Kit Willer è un asso: grazie a lui, Tex e Kit Carson hanno la meglio sulla Banda degli Incappucciati. Il pingue Grosby, ideatore dei sabotaggi contro la Compagnia Ferroviaria, decide allora di aizzare contro i pards i desperados di El Dorado e gli Apaches di Natanis. Ogni sforzo è vano e i capi del complotto trovano la morte nel fuoco! Tempo dopo, Tex giunge insieme al figlio Kit a Pecos City dove i piccoli proprietari subiscono la prepotenza degli sgherri di Sam Truscott, un ricco allevatore."
+  },
+  {
+    "numero": 14,
+    "titolo": "La gola segreta",
+    "data": "01/03/1961",
+    "copertina": "img/texin14.jpg",
+    "ha_censura": true,
+    "ha_rilegatura": true,
+    "ha_prezzo": true,
+    "ha_bollino": true,
+    "ha_autorizzazione": true,
+    "descrizione": "Con Tex sceriffo di Pecos City, la banda di predoni ha le ore contate! Il giudice Vermont, complice dei criminali, viene smascherato e trova la morte gettandosi nel fiume in preda alle fiamme; Sam Truscott, braccato, finisce schiacciato sotto il peso del suo cavallo. Giunti nella terra dei Comanche, Tex e Kit Willer affrontano la minaccia di Lucky Sam, di Mangas e della Donna Pantera, che terrorizzano gli indiani, allo scopo di sottrarne l'oro, con un branco di feroci felini da loro addestrati a uccidere!"
+  },
+  {
+    "numero": 15,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg",
+    "ha_rilegatura": true,
+    "descrizione": ""
+  },
+  {
+    "numero": 16,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+
+  {
+    "numero": 17,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 18,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 19,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 20,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+
+  {
+    "numero": 21,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 22,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 23,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 24,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+
+  {
+    "numero": 25,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 26,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 27,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+
+  {
+    "numero": 28,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 29,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 30,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+
+  {
+    "numero": 31,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 32,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 33,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 34,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 35,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 36,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  },
+  {
+    "numero": 37,
+    "titolo": "",
+    "data": "",
+    "copertina": "img/texin.jpg"
+  }
+]
